@@ -1,0 +1,36 @@
+# AI-Assisted Network Exposure Analysis Application
+
+A Windows-based network scanning application developed as a university project at Middlesex University Dubai.
+
+The application uses Nmap to discover devices on a network and identify open ports, then a AI provides explanations of detected ports and their functions.
+
+## Features
+
+Network device discovery
+Open port detection
+GUI for network scanning
+AI-assisted explanations of ports and services
+Local AI model integration
+
+## Project Files
+
+"python files/" - Python source code used to develop the application 
+"Report.pdf" - Project report describing the application and its development
+"PPT_M00973785.pptx" - Project presentation |
+
+## Application
+
+The compiled application files are not included directly in this repository. They will be made available separately through the project's **Releases** section.
+
+The application requires Nmap and the associated AI model to provide its full functionality. Refer to the release instructions for setup details.
+
+## Technologies and Tools
+
+- Python
+- Nmap
+- Large Language Model (LLM) integration
+- Windows GUI application development
+
+## Disclaimer
+
+This project was developed for educational purposes. Only scan networks and devices that you own or have explicit permission to test.
