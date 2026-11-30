@@ -2,27 +2,27 @@
 
 A Windows-based network scanning application developed as a university project at Middlesex University Dubai.
 
-The application uses Nmap to discover devices on a network and identify open ports, then a AI provides explanations of detected ports and their functions.
+The application uses Nmap to discover devices on a network and identify open ports. An integrated AI component provides explanations of detected ports and their functions.
 
 ## Features
 
-Network device discovery
-Open port detection
-GUI for network scanning
-AI-assisted explanations of ports and services
-Local AI model integration
+- Network device discovery
+- Open port detection
+- Graphical user interface (GUI) for network scanning
+- AI-assisted explanations of ports and services
+- Local AI model integration
 
 ## Project Files
 
-"python files/" - Python source code used to develop the application 
-"Report.pdf" - Project report describing the application and its development
-"PPT_M00973785.pptx" - Project presentation |
+- **`python files/`** — Python source code used to develop the application
+- **`Report.pdf`** — Project report describing the application and its development
+- **`PPT_M00973785.pptx`** — Project presentation
 
-## Application
+## Application Download
 
-The compiled application files are not included directly in this repository. They will be made available separately through the project's **Releases** section.
+The compiled application is available separately through the project's [Releases](https://github.com/Uros05/AI-Assisted-Network-Exposure-Analysis-Application/releases/tag/v1.0) section.
 
-The application requires Nmap and the associated AI model to provide its full functionality. Refer to the release instructions for setup details.
+The application requires Nmap and the associated AI model to provide its full functionality. Refer to the release instructions for installation and setup details.
 
 ## Technologies and Tools
 
